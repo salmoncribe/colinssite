@@ -37,11 +37,11 @@
   </div>
 
   <!-- ABOUT GRID -->
-  <div style="padding-top:70px;">
-    <div class="about-grid" style="padding-top:60px;">
+  <div class="about-wrapper">
+    <div class="about-grid">
       <div class="about-visual fade-in">
         <div class="about-img-main">
-          <span style="position:relative;z-index:1;font-size:100px;">🧽</span>
+          <span class="about-emoji">🧽</span>
         </div>
         <div class="about-badge-float">
           <div class="about-badge-icon">⭐</div>
@@ -70,26 +70,26 @@
   </div>
 
   <!-- STATS BAR -->
-  <section style="background:var(--bg2);padding:50px 5%;">
-    <div style="max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center;" class="fade-in">
+  <div class="stats-bar">
+    <div class="stats-bar-grid fade-in">
       <div>
-        <div class="stat-num" style="font-size:36px;">200+</div>
+        <div class="stat-num stat-num-lg">200+</div>
         <div class="stat-label">Cars Detailed</div>
       </div>
       <div>
-        <div class="stat-num" style="font-size:36px;">5.0★</div>
+        <div class="stat-num stat-num-lg">5.0★</div>
         <div class="stat-label">Google Rating</div>
       </div>
       <div>
-        <div class="stat-num" style="font-size:36px;">3yr</div>
+        <div class="stat-num stat-num-lg">3yr</div>
         <div class="stat-label">Experience</div>
       </div>
       <div>
-        <div class="stat-num" style="font-size:36px;">100%</div>
+        <div class="stat-num stat-num-lg">100%</div>
         <div class="stat-label">Satisfaction</div>
       </div>
     </div>
-  </section>
+  </div>
 
   <!-- VALUES -->
   <section>
@@ -98,7 +98,7 @@
       <h2 class="section-title">How I Work</h2>
       <p class="section-sub">This is what you can always count on when you book with me.</p>
     </div>
-    <div class="why-grid" style="margin-top:48px;">
+    <div class="why-grid">
       <div class="why-card fade-in">
         <div class="why-icon">🤝</div>
         <h3>I Show Up On Time</h3>
@@ -129,7 +129,7 @@
       <h2 class="section-title">Professional Products Only</h2>
       <p class="section-sub">I only use products I'd trust on my own car. No dollar-store stuff, ever.</p>
     </div>
-    <div class="why-grid" style="margin-top:48px;">
+    <div class="why-grid">
       <div class="why-card fade-in">
         <div class="why-icon">🧴</div>
         <h3>pH-Balanced Soaps</h3>
@@ -164,7 +164,7 @@
         <div class="stars">★★★★★</div>
         <p class="testimonial-text">"Colin is the real deal. He came to my house, did a full detail on my Tahoe, and I genuinely could not believe it was the same vehicle. Professional, friendly, and the work speaks for itself."</p>
         <div class="testimonial-author">
-          <div class="author-avatar" style="background:linear-gradient(135deg,#c8a951,#e2c97e);">D</div>
+          <div class="author-avatar avatar-gold">D</div>
           <div>
             <div class="author-name">Derek W.</div>
             <div class="author-vehicle">2020 Chevy Tahoe</div>
@@ -175,7 +175,7 @@
         <div class="stars">★★★★★</div>
         <p class="testimonial-text">"I used to just run through the automatic car wash. After one detail with Colin, I'll never go back. My car's paint actually looks like it has depth now. Unbelievable difference."</p>
         <div class="testimonial-author">
-          <div class="author-avatar" style="background:linear-gradient(135deg,#7c9cbf,#a8c4e0);">M</div>
+          <div class="author-avatar avatar-blue">M</div>
           <div>
             <div class="author-name">Marcus L.</div>
             <div class="author-vehicle">2018 Audi A4</div>
@@ -186,7 +186,7 @@
         <div class="stars">★★★★★</div>
         <p class="testimonial-text">"He was on time, communicative, and the quality was exceptional. I had coffee stains on my driver's seat that had been there for two years. Gone. Like magic. I'll be a regular for sure."</p>
         <div class="testimonial-author">
-          <div class="author-avatar" style="background:linear-gradient(135deg,#7cbf7c,#a8e0a8);">R</div>
+          <div class="author-avatar avatar-green">R</div>
           <div>
             <div class="author-name">Rachel K.</div>
             <div class="author-vehicle">2022 Hyundai Tucson</div>
@@ -200,10 +200,10 @@
   <section class="cta-section">
     <div class="fade-in">
       <div class="section-tag">Let's Work Together</div>
-      <h2 class="section-title">Ready to Book<br><span style="background:linear-gradient(135deg,var(--gold),var(--gold-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Your Detail?</span></h2>
+      <h2 class="section-title">Ready to Book<br><span class="text-gradient">Your Detail?</span></h2>
       <p class="section-sub">Reach out anytime — I'm quick to respond and happy to answer any questions before you book.</p>
     </div>
-    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:40px;" class="fade-in">
+    <div class="btn-group fade-in">
       <a href="booking.html" class="btn btn-primary btn-large">Book Now →</a>
       <a href="services.html" class="btn btn-outline btn-large">View Packages</a>
     </div>
@@ -243,14 +243,14 @@
       <div class="footer-col">
         <h4>Contact</h4>
         <div class="contact-item">📍 Mobile Service — We Come to You</div>
-        <div class="contact-item">📞 (555) 843-2910</div>
-        <div class="contact-item">✉️ colin@carsondetailing.com</div>
+        <div class="contact-item">📞 <a href="tel:5558432910">(555) 843-2910</a></div>
+        <div class="contact-item">✉️ <a href="mailto:colin@carsondetailing.com">colin@carsondetailing.com</a></div>
         <div class="contact-item">🕐 Mon–Sat, 7am – 7pm</div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2024 Carson Detailing Co. All rights reserved.</p>
-      <p style="color:var(--muted);">Insured & Professional</p>
+      <p>© 2025 Carson Detailing Co. All rights reserved.</p>
+      <p class="text-muted">Insured & Professional</p>
     </div>
   </footer>
 
